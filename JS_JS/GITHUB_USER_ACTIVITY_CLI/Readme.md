@@ -5,10 +5,11 @@ A simple command-line application built with **Node.js** that fetches and displa
 This project was built to practice JavaScript fundamentals, asynchronous programming, API integration, error handling, and modular application architecture.
 
 # GitHub User Activity CLI
+# GitHub User Activity CLI
 
-**Repository:** https://github.com/YOUR_USERNAME/GITHUB_USER_ACTIVITY_CLI
+**Repository:** https://github.com/backend-glitch/PROJECTS_4_U/tree/main/JS_JS/GITHUB_USER_ACTIVITY_CLI
 
-**Project Idea:** https://roadmap.sh/projects/github-user-activity 
+**Project URL:** https://roadmap.sh/projects/github-user-activity
 
 ## Features
 

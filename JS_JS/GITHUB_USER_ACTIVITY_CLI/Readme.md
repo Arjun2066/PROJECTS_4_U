@@ -4,6 +4,10 @@ A simple command-line application built with **Node.js** that fetches and displa
 
 This project was built to practice JavaScript fundamentals, asynchronous programming, API integration, error handling, and modular application architecture.
 
+## Project URL
+[GITHUB-USER-ACTIVITY-CLI]https://github.com/backend-glitch/PROJECTS_4_U/tree/main/JS_JS/GITHUB_USER_ACTIVITY_CLI
+
+
 ## Features
 
 - Fetches recent public GitHub activity for any username.
@@ -68,16 +72,17 @@ Run the application with a GitHub username:
 npm start --backend-glitch
 ```
 
-Replace `torvalds` with any GitHub username.
+Replace `backend-glitch` with any GitHub username.
 
 Example output:
 
 ```text
-Github Username : torvalds
+Github Username : backend-glitch
 
-Pushed 0 commit(s) to torvalds/linux at ...
-Pull request opened in torvalds/linux at ...
-Issue opened in torvalds/linux at ...
+Pushed 0 commit(s) tobackend-glitch/at ...
+Pull request opened backend-glitch/at ...
+Issue opened in backend-glitch/at ...
+
 ```
 
 ## Architecture

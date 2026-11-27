@@ -2,14 +2,7 @@
 
 A simple command-line application built with **Node.js** that fetches and displays the recent public activity of any GitHub user using the GitHub Events API.
 
-This project was built to practice JavaScript fundamentals, asynchronous programming, API integration, error handling, and modular application architecture.
-
-# GitHub User Activity CLI
-# GitHub User Activity CLI
-
-**Repository:** https://github.com/backend-glitch/PROJECTS_4_U/tree/main/JS_JS/GITHUB_USER_ACTIVITY_CLI
-
-**Project URL:** https://roadmap.sh/projects/github-user-activity
+This is a solution to the [GitHub User Activity](https://roadmap.sh/projects/github-user-activity) challenge from [roadmap.sh](https://roadmap.sh/).
 
 ## Features
 
@@ -29,9 +22,9 @@ This project was built to practice JavaScript fundamentals, asynchronous program
 
 ## Tech Stack
 
-- **JavaScript (ES Modules)**
-- **Node.js**
-- **GitHub REST API**
+- JavaScript (ES Modules)
+- Node.js
+- GitHub REST API
 - Built-in Fetch API
 
 No external dependencies are required.
@@ -41,16 +34,16 @@ No external dependencies are required.
 ```text
 GITHUB_USER_ACTIVITY_CLI/
 │
-├── app.js                  # Application entry point
-├── monoApp.js              # Original monolithic implementation
+├── app.js
+├── monoApp.js
 ├── package.json
 ├── README.md
 │
 ├── services/
-│   └── githubAPI.js        # GitHub API requests and error handling
+│   └── githubAPI.js
 │
 └── utils/
-    └── formatter.js        # Formats GitHub events for display
+    └── formatter.js
 ```
 
 ## Installation
@@ -61,48 +54,48 @@ Clone the repository:
 git clone https://github.com/backend-glitch/PROJECTS_4_U.git
 ```
 
-Navigate into the project directory:
+Navigate to the project directory:
 
 ```bash
-cd GITHUB_USER_ACTIVITY_CLI
+cd PROJECTS_4_U/JS_JS/GITHUB_USER_ACTIVITY_CLI
 ```
 
-## Usage
+## How to Run
 
-Run the application with a GitHub username:
+Provide a GitHub username as a command-line argument:
 
 ```bash
-npm start --backend-glitch
+npm start -- backend-glitch
 ```
 
 Replace `backend-glitch` with any GitHub username.
 
-Example output:
+## Example Output
 
 ```text
 Github Username : backend-glitch
 
-Pushed 0 commit(s) tobackend-glitch/at ...
-Pull request opened backend-glitch/at ...
-Issue opened in backend-glitch/at ...
-
+Pushed 0 commit(s) to backend-glitch/repository at ...
+Pull request opened in backend-glitch/repository at ...
+Issue opened in backend-glitch/repository at ...
 ```
+
+*Output depends on the user's recent public GitHub activity.*
 
 ## Architecture
 
-The project initially started as a monolithic application, with all logic contained in one JavaScript file.
+The project was initially implemented using a monolithic architecture, with all application logic contained in a single JavaScript file.
 
-It was later refactored into a modular structure:
+It was later refactored into a modular architecture to improve code organization and separation of concerns.
 
 - **app.js:** Handles CLI input, application execution, and terminal output.
-- **services/githubAPI.js:** Handles API requests, response validation, and error propagation.
-- **utils/formatter.js:** Converts GitHub event objects into readable messages.
-
-The original monolithic implementation is retained in `monoApp.js` for architectural comparison.
+- **services/githubAPI.js:** Handles GitHub API requests, response validation, and error propagation.
+- **utils/formatter.js:** Formats GitHub event objects into readable messages.
+- **monoApp.js:** Original monolithic implementation, retained for architectural comparison.
 
 ## Concepts Practiced
 
-- JavaScript modules (`import` and `export`)
+- ES Modules (`import` and `export`)
 - Asynchronous programming (`async` / `await`)
 - Promises and Fetch API
 - HTTP status codes
@@ -110,13 +103,18 @@ The original monolithic implementation is retained in `monoApp.js` for architect
 - Optional chaining and nullish coalescing
 - Command-line arguments (`process.argv`)
 - Separation of concerns
+- Modular application architecture
 
 ## Future Improvements
 
-- Support more GitHub event types.
+- Support additional GitHub event types.
 - Add command-line options for filtering events.
-- Add automated tests.
-- Improve output formatting.
-- Add pagination for retrieving more activity.
+- Implement automated tests.
+- Improve terminal output formatting.
+- Add pagination support.
 
 ---
+
+**Challenge:** [roadmap.sh/projects/github-user-activity](https://roadmap.sh/projects/github-user-activity)
+
+**Repository:** [GitHub User Activity CLI](https://github.com/backend-glitch/PROJECTS_4_U/tree/main/JS_JS/GITHUB_USER_ACTIVITY_CLI)

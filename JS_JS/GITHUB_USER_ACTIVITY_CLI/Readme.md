@@ -8,6 +8,8 @@ This project was built to practice JavaScript fundamentals, asynchronous program
 
 **Repository:** https://github.com/YOUR_USERNAME/GITHUB_USER_ACTIVITY_CLI
 
+**Project Idea:** https://roadmap.sh/projects/github-user-activity 
+
 ## Features
 
 - Fetches recent public GitHub activity for any username.
